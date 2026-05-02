@@ -1,0 +1,10 @@
+{
+  "name": "intern-collab-board",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:server": "npm.cmd --prefix server run dev",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix client run build"
+  }
+}
